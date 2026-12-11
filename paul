@@ -1,0 +1,97 @@
+Important: Make sure the website you submit is not AI slop, meaning work where you just submit what an AI generated for you. If your work is AI slop, you will get a zero on this activity.
+
+Choose one theme for your website:
+
+A personal portfolio (about you, your skills, your projects)
+A small local business (café, bakery, repair shop, resort in Bohol, etc.)
+A school organization or club
+A tourist guide to your hometown
+Rules: HTML and CSS only. No JavaScript, no CSS frameworks (no Bootstrap or Tailwind), and no website builders or templates. Write your own code. Projects copied from classmates or the internet will receive zero.
+
+The Five Required Pages
+Every page must share the same header, navigation bar and footer so the site looks consistent.
+
+#
+
+File name
+
+Page
+
+Must contain
+
+1
+
+index.html
+
+Home
+
+Site title or logo, a hero/banner section with a heading and short intro, at least one image, a link or button to another page
+
+2
+
+about.html
+
+About
+
+At least two paragraphs, a subheading, and an ordered or unordered list (e.g., skills, history, mission and vision)
+
+3
+
+services.html
+
+Services / Products / Projects
+
+At least 3 items shown as cards or boxes (image, title, short description), plus one HTML table (e.g., price list or schedule)
+
+4
+
+gallery.html
+
+Gallery
+
+At least 6 images arranged in a grid, each with alt text and a caption (use figure and figcaption)
+
+5
+
+contact.html
+
+Contact
+
+A form with name, email, a dropdown (select), a message textarea and a submit button, plus contact details (address, email, phone)
+
+ 
+Technical Requirements
+Use this as your checklist before you submit.
+
+HTML
+
+☐ Every page has a proper structure: <!DOCTYPE html>, <html lang="en">, <head> with <meta charset>, <meta name="viewport"> and a <title>, and <body>
+☐ Semantic elements are used: <header>, <nav>, <main>, <section>, <footer> (and <article> or <aside> where they fit)
+☐ The navigation bar links to all 5 pages using relative links (e.g., href="about.html"), and every link works
+☐ Headings follow order (one <h1> per page, then <h2>, <h3>)
+☐ All images have meaningful alt text
+☐ Code is properly indented and has at least a few comments
+CSS
+
+☐ One external stylesheet (css/style.css) linked to all pages — no inline styles
+☐ Uses element, class and id selectors
+☐ A consistent color scheme and at least one font (Google Fonts is allowed)
+☐ Box model is applied: margin, padding, border
+☐ Layout uses Flexbox and/or CSS Grid (navigation, cards, gallery)
+☐ At least one :hover effect (e.g., nav links, buttons, cards)
+☐ Styled form and table
+☐ Bonus: a media query so the site looks good on a phone
+Folder structure
+
+lastname-website/
+├── index.html
+├── about.html
+├── services.html
+├── gallery.html
+├── contact.html
+├── css/
+│   └── style.css
+└── images/
+    └── (all your images)
+
+Use lowercase file names with no spaces. Store images inside the images folder and link them with relative paths (e.g., images/banner.jpg), not paths from your own computer like C:\Users\....
