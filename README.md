@@ -1,21 +1,21 @@
 Montealto-activity1
 montealto-website/
 
-<index.html>
-<about.html>
-<services.html>
-<gallery.html>
-<contact.html>
+index.html
+about.html
+services.html
+gallery.html
+contact.html
  
- <css/
-     style.css>
-<images>
-    <hero-beach.svg>
-    <cottage.svg>
-    <pool.svg>
-    <dining.svg>
-    <garden.svg>
-    <sunset.svg>
+ css/
+     style.css
+images
+    hero-beach.svg
+    cottage.svg
+    pool.svg
+    dining.svg
+    garden.svg
+    sunset.svg
 
 <!DOCTYPE html>
 <html lang="en">
